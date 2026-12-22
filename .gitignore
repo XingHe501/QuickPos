@@ -1,0 +1,15 @@
+.gradle/
+.idea/
+.kotlin/
+**/build/
+local.properties
+local.sync.properties
+*.jks
+*.keystore
+*.apk
+*.aab
+*.pulse-generated-original-*
+app/release/
+pos.db
+*.db-shm
+*.db-wal
